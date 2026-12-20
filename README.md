@@ -327,5 +327,10 @@ The project helped me strengthen my understanding of how frontend, backend, and 
 
 **GitHub:** [DevFlow Repository](<https://github.com/SamruddhiBhagwat24/DevFlow>)
 
-**Demo:** Screenshots of the application are available in the `docs/screenshots/` directory.
+## Author
+
+**Samruddhi Bhagwat**
+
+B.E. Artificial Intelligence & Data Science  
+D. Y. Patil College of Engineering, Akurdi
 
