@@ -1,6 +1,6 @@
 import cors from 'cors';
 import express from 'express';
-import { getDatabaseStatus } from './config/db.js';
+import { connectDB, getDatabaseStatus } from './config/db.js';
 import { errorHandler, notFoundHandler } from './middleware/errorMiddleware.js';
 import authRoutes from './routes/authRoutes.js';
 import dashboardRoutes from './routes/dashboardRoutes.js';
@@ -39,7 +39,18 @@ app.use(cors(corsOptions));
 app.options('/{*splat}', cors(corsOptions));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(async (req, res, next) => {
+  const result = await connectDB();
 
+  if (!result.connected && req.path !== '/api/health') {
+    return res.status(503).json({
+      success: false,
+      message: 'Database connection unavailable',
+    });
+  }
+
+  next();
+});
 app.get('/api/health', (req, res) => {
   res.status(200).json({
     success: true,
