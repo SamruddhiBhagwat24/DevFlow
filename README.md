@@ -123,8 +123,8 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd DEVFLOW
+git clone https://github.com/SamruddhiBhagwat24/DevFlow.git
+cd DevFlow
 ```
 
 ### 2. Set Up the Backend
@@ -325,8 +325,7 @@ The project helped me strengthen my understanding of how frontend, backend, and 
 
 ## Repository
 
-**GitHub:** [DevFlow Repository](<https://github.com/SamruddhiBhagwat24/DevFlow>)
-
+**GitHub:** [DevFlow Repository](https://github.com/SamruddhiBhagwat24/DevFlow)
 ## Author
 
 **Samruddhi Bhagwat**
